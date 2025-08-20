@@ -1,0 +1,2 @@
+from,to,start_date,end_date,flight_id,airline,depart_time,arrive_time,final_price,offer_type,offer_value,payment_method
+BLR,AMS,2025-11-10,2025-11-22,BA21D2BC1,KLM Royal Dutch Airlines,23:55,06:10,577.12,Mid-bucket promo,5% off (>= $350),Credit Card (Visa)

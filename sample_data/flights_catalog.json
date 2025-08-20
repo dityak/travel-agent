@@ -1,0 +1,8 @@
+[
+    {"id": "F001", "from": "EWR", "to": "SFO", "depart_date": "2025-09-10", "return_date": "2025-09-15", "airline": "United",   "depart_time": "07:10", "arrive_time": "10:25", "base_price": 410.00},
+    {"id": "F002", "from": "EWR", "to": "SFO", "depart_date": "2025-09-10", "return_date": "2025-09-15", "airline": "Alaska",   "depart_time": "09:00", "arrive_time": "12:20", "base_price": 380.00},
+    {"id": "F003", "from": "JFK", "to": "LHR", "depart_date": "2025-09-12", "return_date": "2025-09-20", "airline": "British",  "depart_time": "20:45", "arrive_time": "08:15", "base_price": 790.00},
+    {"id": "F004", "from": "BOM", "to": "DEL", "depart_date": "2025-09-05", "return_date": "2025-09-08", "airline": "Vistara",  "depart_time": "10:30", "arrive_time": "12:45", "base_price": 120.00},
+    {"id": "F005", "from": "BLR", "to": "DEL", "depart_date": "2025-09-05", "return_date": "2025-09-08", "airline": "IndiGo",   "depart_time": "06:15", "arrive_time": "08:45", "base_price": 95.00}
+  ]
+  
